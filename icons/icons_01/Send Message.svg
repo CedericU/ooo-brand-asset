@@ -1,0 +1,5 @@
+<svg id="Send_Message" data-name="Send Message" xmlns="http://www.w3.org/2000/svg" width="71" height="71" viewBox="0 0 71 71">
+  <rect id="Rectangle_382" data-name="Rectangle 382" width="71" height="71" fill="#d8edf2" opacity="0"/>
+  <circle id="Ellipse_48" data-name="Ellipse 48" cx="29" cy="29" r="29" transform="translate(6 6)" fill="#d8edf2"/>
+  <path id="ios-send" d="M26.185,4.553,4.78,13.882a.491.491,0,0,0,.017.892l5.79,3.271a.934.934,0,0,0,1.067-.1L23.072,8.1c.076-.064.257-.187.327-.117s-.041.251-.1.327L13.416,19.433a.93.93,0,0,0-.093,1.114l3.784,6.07a.492.492,0,0,0,.886-.012L26.844,5.2A.491.491,0,0,0,26.185,4.553Z" transform="translate(19.485 19.485)" fill="#d8edf2"/>
+</svg>

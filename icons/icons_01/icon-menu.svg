@@ -1,0 +1,10 @@
+<svg id="icon-menu" xmlns="http://www.w3.org/2000/svg" width="71" height="71" viewBox="0 0 71 71">
+  <rect id="Rectangle_423" data-name="Rectangle 423" width="71" height="71" fill="#d8edf2" opacity="0"/>
+  <g id="Icon_ionic-ios-menu" data-name="Icon ionic-ios-menu" transform="translate(20.789 25.587)">
+    <g id="Group_3307" data-name="Group 3307" transform="translate(0)">
+      <path id="Path_11486" data-name="Path 11486" d="M32.086,14.237H5.7c-.66,0-1.2-.925-1.2-2.056h0c0-1.131.54-2.056,1.2-2.056H32.086c.66,0,1.2.925,1.2,2.056h0C33.285,13.312,32.746,14.237,32.086,14.237Z" transform="translate(-4.5 -10.125)" fill="#d8edf2"/>
+      <path id="Path_11487" data-name="Path 11487" d="M32.086,20.987H5.7c-.66,0-1.2-.925-1.2-2.056h0c0-1.131.54-2.056,1.2-2.056H32.086c.66,0,1.2.925,1.2,2.056h0C33.285,20.062,32.746,20.987,32.086,20.987Z" transform="translate(-4.5 -9.336)" fill="#d8edf2"/>
+      <path id="Path_11488" data-name="Path 11488" d="M32.086,27.737H5.7c-.66,0-1.2-.925-1.2-2.056h0c0-1.131.54-2.056,1.2-2.056H32.086c.66,0,1.2.925,1.2,2.056h0C33.285,26.812,32.746,27.737,32.086,27.737Z" transform="translate(-4.5 -8.547)" fill="#d8edf2"/>
+    </g>
+  </g>
+</svg>
